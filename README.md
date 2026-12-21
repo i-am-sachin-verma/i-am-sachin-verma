@@ -214,3 +214,13 @@ I'm Sachin Verma, a student exploring the world of programming and software deve
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:003b00,50:008f39,100:39d353&height=120&section=footer"/>
 
 </div>
+
+<div align="center">
+
+<h2>Developer Activity</h2>
+
+<img width="100%"
+src="./assets/contribution-map.svg"
+alt="Decorative developer activity map"/>
+
+</div>
